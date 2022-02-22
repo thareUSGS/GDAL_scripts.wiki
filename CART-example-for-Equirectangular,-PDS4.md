@@ -1,4 +1,4 @@
-...
+```
 <cart:Cartography>
 <Local_Internal_Reference>
   <local_identifier_reference>image</local_identifier_reference>
@@ -48,4 +48,4 @@
   </cart:Horizontal_Coordinate_System_Definition>
 </cart:Spatial_Reference_Information>
 </cart:Cartography>
-...
+```
